@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecart.client.EEPriceClientTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-15T18:36:15.522Z" hostname="Saumyas-MacBook-Pro.local" time="0.174">
+  <properties/>
+  <testcase name="shouldThrowExceptionForMalformedJson()" classname="com.ecart.client.EEPriceClientTest" time="0.157"/>
+  <testcase name="shouldThrowExceptionForUnexpectedStatus()" classname="com.ecart.client.EEPriceClientTest" time="0.003"/>
+  <testcase name="shouldThrowExceptionForNetworkFailure()" classname="com.ecart.client.EEPriceClientTest" time="0.001"/>
+  <testcase name="shouldThrowExceptionForNegativeProductPrice()" classname="com.ecart.client.EEPriceClientTest" time="0.003"/>
+  <testcase name="shouldReturnPriceForProduct()" classname="com.ecart.client.EEPriceClientTest" time="0.002"/>
+  <testcase name="shouldThrowExceptionForNullProductPrice()" classname="com.ecart.client.EEPriceClientTest" time="0.002"/>
+  <testcase name="shouldThrowExceptionForInterruptedRequest()" classname="com.ecart.client.EEPriceClientTest" time="0.001"/>
+  <testcase name="shouldThrowExceptionForMissingPrice()" classname="com.ecart.client.EEPriceClientTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

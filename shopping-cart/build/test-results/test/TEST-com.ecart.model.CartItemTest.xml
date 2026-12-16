@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecart.model.CartItemTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-15T18:36:15.698Z" hostname="Saumyas-MacBook-Pro.local" time="0.001">
+  <properties/>
+  <testcase name="shouldAddQuantityOfProduct()" classname="com.ecart.model.CartItemTest" time="0.0"/>
+  <testcase name="shouldCalculateTotalForCartItem()" classname="com.ecart.model.CartItemTest" time="0.0"/>
+  <testcase name="shouldCalculateZeroAsTotalForNoQuantity()" classname="com.ecart.model.CartItemTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
